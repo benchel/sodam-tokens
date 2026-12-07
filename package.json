@@ -2,15 +2,33 @@
   "name": "sodam-tokens",
   "version": "1.0.0",
   "description": "피그마의 variables를 토큰으로 저장 및 관리",
-  "main": "index.js",
+  "files": [
+    "dist",
+    "tokens"
+  ],
+  "exports": {
+    "./css": "./dist/css/variables.css",
+    "./scss": "./dist/scss/_variables.scss",
+    "./tailwind": "./dist/tailwind/theme.css",
+    "./tokens.json": "./tokens/sodam.json",
+    "./package.json": "./package.json"
+  },
+  "style": "dist/css/variables.css",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "node build-tokens.mjs",
+    "prepublishOnly": "npm run build"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/benchel/Sodam-tokens.git"
   },
-  "keywords": [],
+  "keywords": [
+    "design-tokens",
+    "figma",
+    "style-dictionary",
+    "css-variables",
+    "tailwind"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
