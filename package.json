@@ -1,0 +1,24 @@
+{
+  "name": "sodam-tokens",
+  "version": "1.0.0",
+  "description": "피그마의 variables를 토큰으로 저장 및 관리",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/benchel/Sodam-tokens.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/benchel/Sodam-tokens/issues"
+  },
+  "homepage": "https://github.com/benchel/Sodam-tokens#readme",
+  "devDependencies": {
+    "style-dictionary": "^5.8.0"
+  }
+}
