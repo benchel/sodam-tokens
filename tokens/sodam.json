@@ -1,0 +1,746 @@
+{
+  "corner radius": {
+    "2": {
+      "$value": 2,
+      "$type": "number"
+    },
+    "4": {
+      "$value": 4,
+      "$type": "number"
+    },
+    "8": {
+      "$value": 8,
+      "$type": "number"
+    },
+    "12": {
+      "$value": 12,
+      "$type": "number"
+    },
+    "14": {
+      "$value": 14,
+      "$type": "number"
+    },
+    "16": {
+      "$value": 16,
+      "$type": "number"
+    },
+    "18": {
+      "$value": 18,
+      "$type": "number"
+    },
+    "20": {
+      "$value": 20,
+      "$type": "number"
+    },
+    "28": {
+      "$value": 28,
+      "$type": "number"
+    },
+    "36": {
+      "$value": 36,
+      "$type": "number"
+    },
+    "44": {
+      "$value": 44,
+      "$type": "number"
+    },
+    "125": {
+      "$value": 125,
+      "$type": "number"
+    },
+    "999": {
+      "$value": 999,
+      "$type": "number"
+    },
+    "2_5": {
+      "$value": 2.5,
+      "$type": "number"
+    }
+  },
+  "color": {
+    "olive": {
+      "16": {
+        "$value": "#383e15",
+        "$type": "color"
+      },
+      "24": {
+        "$value": "#505820",
+        "$type": "color"
+      },
+      "31": {
+        "$value": "#8a7214",
+        "$type": "color"
+      },
+      "33": {
+        "$value": "#6e7a2e",
+        "$type": "color"
+      },
+      "47": {
+        "$value": "#f2d900",
+        "$type": "color"
+      },
+      "50": {
+        "$value": "#fee500",
+        "$type": "color"
+      },
+      "66": {
+        "$value": "#f8d058",
+        "$type": "color"
+      },
+      "78": {
+        "$value": "#e6d9a6",
+        "$type": "color"
+      },
+      "84": {
+        "$value": "#efe6be",
+        "$type": "color"
+      },
+      "86": {
+        "$value": "#e0e4d3",
+        "$type": "color"
+      },
+      "87": {
+        "$value": "#f7efc6",
+        "$type": "color"
+      }
+    },
+    "white": {
+      "solid": {
+        "$value": "#ffffff",
+        "$type": "color"
+      },
+      " 97%": {
+        "$value": "#fffffff7",
+        "$type": "color"
+      }
+    },
+    "grey": {
+      "10": {
+        "$value": "#191919",
+        "$type": "color"
+      },
+      "17": {
+        "$value": "#292e27",
+        "$type": "color"
+      },
+      "35": {
+        "$value": "#5a6150",
+        "$type": "color"
+      },
+      "39": {
+        "$value": "#62665f",
+        "$type": "color"
+      },
+      "40": {
+        "$value": "#696f5b",
+        "$type": "color"
+      },
+      "43": {
+        "$value": "#6e726a",
+        "$type": "color"
+      },
+      "53": {
+        "$value": "#878c80",
+        "$type": "color"
+      },
+      "54": {
+        "$value": "#8a8e86",
+        "$type": "color"
+      },
+      "70": {
+        "$value": "#b5b9ae",
+        "$type": "color"
+      },
+      "92": {
+        "$value": "#eef0e5",
+        "$type": "color"
+      },
+      "93": {
+        "$value": "#eef0ea",
+        "$type": "color"
+      },
+      "94": {
+        "$value": "#f3f4ec",
+        "$type": "color"
+      },
+      "95": {
+        "$value": "#f3f5ee",
+        "$type": "color"
+      },
+      "96": {
+        "$value": "#f6f7f3",
+        "$type": "color"
+      },
+      "97": {
+        "$value": "#fff1f1",
+        "$type": "color"
+      },
+      "94 2": {
+        "$value": "#f1f3ed",
+        "$type": "color"
+      },
+      "94 3": {
+        "$value": "#efefef",
+        "$type": "color"
+      },
+      "94 4": {
+        "$value": "#fcf8e1",
+        "$type": "color"
+      },
+      "97 2": {
+        "$value": "#fafaf4",
+        "$type": "color"
+      }
+    },
+    "chartreuse-green": {
+      "19": {
+        "$value": "#30352a",
+        "$type": "color"
+      },
+      "24": {
+        "$value": "#3d4335",
+        "$type": "color"
+      },
+      "26": {
+        "$value": "#414e38",
+        "$type": "color"
+      },
+      "28": {
+        "$value": "#4a5040",
+        "$type": "color"
+      },
+      "31": {
+        "$value": "#4c5b41",
+        "$type": "color"
+      },
+      "32": {
+        "$value": "#565c48",
+        "$type": "color"
+      },
+      "37": {
+        "$value": "#5d6d50",
+        "$type": "color"
+      },
+      "50": {
+        "$value": "#86926b",
+        "$type": "color"
+      },
+      "58": {
+        "$value": "#9aa088",
+        "$type": "color"
+      },
+      "62": {
+        "$value": "#a7b28a",
+        "$type": "color"
+      },
+      "85": {
+        "$value": "#dde3cf",
+        "$type": "color"
+      },
+      "86": {
+        "$value": "#dde1d8",
+        "$type": "color"
+      },
+      "89": {
+        "$value": "#e3e6df",
+        "$type": "color"
+      },
+      "14 45%": {
+        "$value": "#24281e73",
+        "$type": "color"
+      }
+    },
+    "orange": {
+      "32": {
+        "$value": "#6b5a3a",
+        "$type": "color"
+      },
+      "59": {
+        "$value": "#b99673",
+        "$type": "color"
+      },
+      "63": {
+        "$value": "#f5c84c",
+        "$type": "color"
+      }
+    },
+    "red": {
+      "35": {
+        "$value": "#8e2626",
+        "$type": "color"
+      },
+      "42": {
+        "$value": "#a92f2f",
+        "$type": "color"
+      },
+      "51": {
+        "$value": "#c83d3d",
+        "$type": "color"
+      }
+    },
+    "black": {
+      "solid": {
+        "$value": "#000000",
+        "$type": "color"
+      },
+      " 0%": {
+        "$value": "#00000000",
+        "$type": "color"
+      }
+    }
+  },
+  "font family": {
+    "Font 1": {
+      "$value": "Noto Sans KR",
+      "$type": "string"
+    },
+    "Font 2": {
+      "$value": "Inter",
+      "$type": "string"
+    }
+  },
+  "font size": {
+    "12": {
+      "$value": 12,
+      "$type": "number"
+    },
+    "13": {
+      "$value": 13,
+      "$type": "number"
+    },
+    "14": {
+      "$value": 14,
+      "$type": "number"
+    },
+    "15": {
+      "$value": 15,
+      "$type": "number"
+    },
+    "16": {
+      "$value": 16,
+      "$type": "number"
+    },
+    "17": {
+      "$value": 17,
+      "$type": "number"
+    },
+    "18": {
+      "$value": 18,
+      "$type": "number"
+    },
+    "19": {
+      "$value": 19,
+      "$type": "number"
+    },
+    "20": {
+      "$value": 20,
+      "$type": "number"
+    },
+    "21": {
+      "$value": 21,
+      "$type": "number"
+    },
+    "22": {
+      "$value": 22,
+      "$type": "number"
+    },
+    "24": {
+      "$value": 24,
+      "$type": "number"
+    },
+    "26": {
+      "$value": 26,
+      "$type": "number"
+    },
+    "28": {
+      "$value": 28,
+      "$type": "number"
+    },
+    "30": {
+      "$value": 30,
+      "$type": "number"
+    },
+    "32": {
+      "$value": 32,
+      "$type": "number"
+    },
+    "34": {
+      "$value": 34,
+      "$type": "number"
+    },
+    "40": {
+      "$value": 40,
+      "$type": "number"
+    }
+  },
+  "font weight": {
+    "400": {
+      "$value": 400,
+      "$type": "number"
+    },
+    "500": {
+      "$value": 500,
+      "$type": "number"
+    },
+    "600": {
+      "$value": 600,
+      "$type": "number"
+    },
+    "700": {
+      "$value": 700,
+      "$type": "number"
+    },
+    "800": {
+      "$value": 800,
+      "$type": "number"
+    }
+  },
+  "letter spacing": {
+    "-0_16": {
+      "$value": -0.1599999964237213,
+      "$type": "number"
+    },
+    "0_26": {
+      "$value": 0.25999999046325684,
+      "$type": "number"
+    },
+    "-0_8": {
+      "$value": -0.800000011920929,
+      "$type": "number"
+    },
+    "-0_38": {
+      "$value": -0.3799999952316284,
+      "$type": "number"
+    },
+    "-0_4": {
+      "$value": -0.4000000059604645,
+      "$type": "number"
+    },
+    "-0_48": {
+      "$value": -0.47999998927116394,
+      "$type": "number"
+    },
+    "-0_44": {
+      "$value": -0.4399999976158142,
+      "$type": "number"
+    },
+    "-0_36": {
+      "$value": -0.36000001430511475,
+      "$type": "number"
+    },
+    "-0_64": {
+      "$value": -0.6399999856948853,
+      "$type": "number"
+    },
+    "-0_56": {
+      "$value": -0.5600000023841858,
+      "$type": "number"
+    },
+    "-0_34": {
+      "$value": -0.3400000035762787,
+      "$type": "number"
+    },
+    "-0_68": {
+      "$value": -0.6800000071525574,
+      "$type": "number"
+    },
+    "-0_52": {
+      "$value": -0.5199999809265137,
+      "$type": "number"
+    },
+    "-0_42": {
+      "$value": -0.41999998688697815,
+      "$type": "number"
+    },
+    "-0_6": {
+      "$value": -0.6000000238418579,
+      "$type": "number"
+    },
+    "-0_32": {
+      "$value": -0.3199999928474426,
+      "$type": "number"
+    },
+    "1_2": {
+      "$value": 1.2000000476837158,
+      "$type": "number"
+    }
+  },
+  "line height": {
+    "12": {
+      "$value": 12,
+      "$type": "number"
+    },
+    "13": {
+      "$value": 13,
+      "$type": "number"
+    },
+    "21": {
+      "$value": 21,
+      "$type": "number"
+    },
+    "24": {
+      "$value": 24,
+      "$type": "number"
+    },
+    "30": {
+      "$value": 30,
+      "$type": "number"
+    },
+    "32": {
+      "$value": 32,
+      "$type": "number"
+    },
+    "48": {
+      "$value": 48,
+      "$type": "number"
+    },
+    "52": {
+      "$value": 52,
+      "$type": "number"
+    },
+    "25_6": {
+      "$value": 25.600000381469727,
+      "$type": "number"
+    },
+    "22_4": {
+      "$value": 22.399999618530273,
+      "$type": "number"
+    },
+    "27_2": {
+      "$value": 27.200000762939453,
+      "$type": "number"
+    },
+    "28_8": {
+      "$value": 28.799999237060547,
+      "$type": "number"
+    },
+    "20_8": {
+      "$value": 20.799999237060547,
+      "$type": "number"
+    },
+    "44_8": {
+      "$value": 44.79999923706055,
+      "$type": "number"
+    },
+    "28_9": {
+      "$value": 28.899999618530273,
+      "$type": "number"
+    },
+    "30_4": {
+      "$value": 30.399999618530273,
+      "$type": "number"
+    },
+    "38_4": {
+      "$value": 38.400001525878906,
+      "$type": "number"
+    },
+    "35_2": {
+      "$value": 35.20000076293945,
+      "$type": "number"
+    },
+    "26_4": {
+      "$value": 26.399999618530273,
+      "$type": "number"
+    },
+    "23_2": {
+      "$value": 23.200000762939453,
+      "$type": "number"
+    },
+    "19_6": {
+      "$value": 19.600000381469727,
+      "$type": "number"
+    },
+    "51_2": {
+      "$value": 51.20000076293945,
+      "$type": "number"
+    },
+    "22_5": {
+      "$value": 22.5,
+      "$type": "number"
+    },
+    "45_9": {
+      "$value": 45.900001525878906,
+      "$type": "number"
+    },
+    "36_4": {
+      "$value": 36.400001525878906,
+      "$type": "number"
+    },
+    "33_6": {
+      "$value": 33.599998474121094,
+      "$type": "number"
+    }
+  },
+  "stroke weight": {
+    "1": {
+      "$value": 1,
+      "$type": "number"
+    },
+    "2": {
+      "$value": 2,
+      "$type": "number"
+    },
+    "3": {
+      "$value": 3,
+      "$type": "number"
+    },
+    "21": {
+      "$value": 21,
+      "$type": "number"
+    },
+    "1_33": {
+      "$value": 1.3333333730697632,
+      "$type": "number"
+    },
+    "1_83": {
+      "$value": 1.8333333730697632,
+      "$type": "number"
+    },
+    "1_5": {
+      "$value": 1.5,
+      "$type": "number"
+    },
+    "1_8": {
+      "$value": 1.8000000715255737,
+      "$type": "number"
+    },
+    "1_08": {
+      "$value": 1.0833333730697632,
+      "$type": "number"
+    },
+    "0_83": {
+      "$value": 0.8333333134651184,
+      "$type": "number"
+    },
+    "16_8": {
+      "$value": 16.80000114440918,
+      "$type": "number"
+    }
+  },
+  "opacity": {
+    "100": {
+      "$value": 100,
+      "$type": "number"
+    }
+  },
+  "height": {
+    "32": {
+      "$value": 32,
+      "$type": "number"
+    },
+    "34": {
+      "$value": 34,
+      "$type": "number"
+    },
+    "36": {
+      "$value": 36,
+      "$type": "number"
+    },
+    "40": {
+      "$value": 40,
+      "$type": "number"
+    },
+    "44": {
+      "$value": 44,
+      "$type": "number"
+    },
+    "48": {
+      "$value": 48,
+      "$type": "number"
+    },
+    "50": {
+      "$value": 50,
+      "$type": "number"
+    },
+    "54": {
+      "$value": 54,
+      "$type": "number"
+    },
+    "64": {
+      "$value": 64,
+      "$type": "number"
+    },
+    "104": {
+      "$value": 104,
+      "$type": "number"
+    },
+    "168": {
+      "$value": 168,
+      "$type": "number"
+    },
+    "520": {
+      "$value": 520,
+      "$type": "number"
+    },
+    "1160": {
+      "$value": 1160,
+      "$type": "number"
+    },
+    "1200": {
+      "$value": 1200,
+      "$type": "number"
+    }
+  },
+  "width": {
+    "16": {
+      "$value": 16,
+      "$type": "number"
+    },
+    "18": {
+      "$value": 18,
+      "$type": "number"
+    },
+    "22": {
+      "$value": 22,
+      "$type": "number"
+    },
+    "260": {
+      "$value": 260,
+      "$type": "number"
+    },
+    "320": {
+      "$value": 320,
+      "$type": "number"
+    },
+    "420": {
+      "$value": 420,
+      "$type": "number"
+    },
+    "440": {
+      "$value": 440,
+      "$type": "number"
+    },
+    "460": {
+      "$value": 460,
+      "$type": "number"
+    },
+    "640": {
+      "$value": 640,
+      "$type": "number"
+    },
+    "760": {
+      "$value": 760,
+      "$type": "number"
+    },
+    "880": {
+      "$value": 880,
+      "$type": "number"
+    },
+    "1040": {
+      "$value": 1040,
+      "$type": "number"
+    },
+    "1264": {
+      "$value": 1264,
+      "$type": "number"
+    },
+    "1888": {
+      "$value": 1888,
+      "$type": "number"
+    },
+    "458_38": {
+      "$value": 458.3800048828125,
+      "$type": "number"
+    }
+  }
+}
