@@ -1,6 +1,6 @@
 {
   "name": "sodam-tokens",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "피그마의 variables를 토큰으로 저장 및 관리",
   "files": [
     "dist",
